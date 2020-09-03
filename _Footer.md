@@ -1,7 +1,6 @@
 Screaming Tree team:
-Caleb Coffin(Project Manager)
-***
 
+Caleb Coffin(Project Manager)
 Vy Doan(Team Leader)
 Jeffrey Chan(Secretary)
 Nisarg Shah(Integration Liaison)
