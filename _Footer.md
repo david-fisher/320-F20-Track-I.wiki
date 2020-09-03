@@ -1,10 +1,10 @@
-Business in the Frontend, Party in the Backend:
+Screaming Tree team:
+Caleb Coffin(Project Manager)
+***
 
-Maeve Newman (Project Manager)
-Andy Zhu (Team Leader) 
-Jamie Nguyen (Secretary) 
-Vincent Tran (Integration Liaison) 
-Kamran Zolfonoon (Customer Liaison) 
-Joshua Holden
-Vrishabh Ravichander 
-Yulin Yang
+Vy Doan(Team Leader)
+Jeffrey Chan(Secretary)
+Nisarg Shah(Integration Liaison)
+Jackie Yu(Customer Liaison)
+Stephen Disario
+Vani Korepu
